@@ -1,0 +1,4 @@
+cron.log
+.env
+seen_releases.json
+botenv/
